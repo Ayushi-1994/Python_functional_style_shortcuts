@@ -3,13 +3,13 @@
 
 Following are some functional style shortcuts described in this repo to write more efficient code.
 
-01-lambda
-02-key-parameter
-03-sorted
-04-max
-05-min
-06-list-comprehension
-07-dict-comprehension
-08-enumerate
-09-zip
-10-counter
+1. lambda_function
+2. key_parameter
+3. sorted_function
+4. max_function
+5. min_function
+6. list_comprehension
+7. dictionary_comprehension
+8. enumerate_function
+9. zip_function
+10. collections_counter
