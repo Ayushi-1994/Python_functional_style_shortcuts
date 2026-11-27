@@ -1,0 +1,1 @@
+# Python_functional_style_shortcuts
